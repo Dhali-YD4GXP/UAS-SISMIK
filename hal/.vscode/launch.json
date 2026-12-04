@@ -1,0 +1,18 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "STM32: Debug (ST-Link)",
+            "type": "stlinkgdbtarget",
+            "request": "launch",
+            "origin": "snippet",
+            "cwd": "${workspaceFolder}",
+            "preBuild": "${command:st-stm32-ide-debug-launch.build}",
+            "runEntry": "main",
+            "deviceName": "STM32F401VD",
+            "deviceCore": "Cortex-M4",
+            "svdPath": "${workspaceFolder}/svd/STM32F401.svd",
+            "imagesAndSymbols": [ { "imageFileName": "${workspaceFolder}/build/Debug/sismik_hal.elf" } ]
+        }
+    ]
+}

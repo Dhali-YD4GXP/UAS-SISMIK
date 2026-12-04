@@ -1,0 +1,8 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        { "label": "Build (Debug)", "type": "shell", "command": "bash", "args": ["${workspaceFolder}/scripts/build.sh", "Debug"], "problemMatcher": ["$gcc"], "group": { "kind": "build", "isDefault": true } },
+        { "label": "Flash (ST-Link)", "type": "shell", "command": "bash", "args": ["${workspaceFolder}/scripts/flash.sh"], "problemMatcher": [] },
+        { "label": "Build + Flash", "dependsOrder": "sequence", "dependsOn": ["Build (Debug)", "Flash (ST-Link)"], "problemMatcher": [] }
+    ]
+}

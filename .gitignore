@@ -1,0 +1,18 @@
+# Build artifacts
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.map
+*.a
+*.d
+
+# Editor / IDE
+.vscode/*.log
+*.swp
+*.swo
