@@ -16,3 +16,6 @@ CMakeCache.txt
 .vscode/*.log
 *.swp
 *.swo
+
+# Prebuilt firmware (.elf) untuk STM32CubeMonitor — kecuali folder release/
+!release/*.elf
